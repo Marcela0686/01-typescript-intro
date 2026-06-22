@@ -23,7 +23,7 @@ interface TaxCalculationOptions {
 }
 
 
-function taxCalculation(options: TaxCalculationOptions): [number, number] {
+export function taxCalculation(options: TaxCalculationOptions): [number, number] {
    
     let total = 0;
 
@@ -51,7 +51,7 @@ console.log('Tax', tax);
 
 
 
-export {};
+
 //Desestructuración de funciones es básicamente lo mismo que hemos ido haciendo con los
 //objetos pero con funciones. Se pueden omitir elementos usando comas.
 //Se usaran llaves normales en vez de llaves cuadradas. Se pueden usar el operador rest para obtener el resto de los elementos en un nuevo arreglo. 
